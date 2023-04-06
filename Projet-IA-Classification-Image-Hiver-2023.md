@@ -48,6 +48,23 @@ est un code android avec le code python en tensorflowlite intégré. Avec un apa
 source :https://www.youtube.com/watch?v=yV9nrRIC_R0&ab_channel=IJApps
 
 
+Le fichier
+**8tuto1sitetensorfloworgimageclassification**
+_Détection de fleur. _
+est un tutorial sur tensorflow où il y a des graphique et un réentrainement de modèle.
+source :https://www.tensorflow.org/tutorials/images/classification?hl=fr
+
+
+Le fichier
+**9Fruit_Classification_TensorFlow_Model_for_Android_App3**
+_Détection d'une pomme , une cerise ou une orange. _
+est un code python. Ajout des graphique et un réentrainement de modèle.
+
+
+Le fichier
+**10Fruit_Classification_TensorFlow_Model_for_Android_App4**
+_Détection d'une pomme , une cerise ou une orange. _
+resoudre problème du graphique
 
 
 Le fichier
