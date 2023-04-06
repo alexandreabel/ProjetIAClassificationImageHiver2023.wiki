@@ -66,6 +66,11 @@ Le fichier
 _Détection d'une pomme , une cerise ou une orange. _
 resoudre problème du graphique
 
+Le fichier
+**11TestDetectionObject6PommeAugmenter**
+_Détection d'une pomme , une cerise ou une orange. _
+est un code android avec le code python en tensorflowlite intégré. Avec un apareil photo qui detecte si sur l'image c'est une pomme, une cerise, une orange.
+
 
 Le fichier
 **22FruitClassificationCerise13CodePythonFinal**
