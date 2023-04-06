@@ -28,3 +28,10 @@ Le fichier
 _Détection si une personne est heureuse ou triste _
 est un code android avec le code python en tensorflowlite intégré. Avec un apareil photo qui detecte si sur l'image la personne est heureuse ou triste.
 source :https://www.youtube.com/watch?v=yV9nrRIC_R0&ab_channel=IJApps
+
+
+Le fichier
+**22FruitClassificationCerise13CodePythonFinal**
+_ Code d'entrainement pyton final pour detecter les 13 objet soit si c une pomme, une cerise , une orange , un 7up, Alexandre Abel, du Nesquik au chocolat, du Nesquik au fraise, un chocolat Skor,une coffee crisp , de la sauce hot chicken ,du thon Rio mare ,de la moutarde ou du deodorant Axe
+ _  Modèle tensorflowLite entrainer pendant 40 heures (gpu non fonctionnelle)
+
